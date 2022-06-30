@@ -15,18 +15,18 @@ Some short URLs I have configured:
 
 #### Dark Theme
 
-![](img/public-dark.png)
+[![](img/public-dark.png)](img/public-dark.png)
 
 #### Light Theme
 
-![](img/public-light.png)
+[![](img/public-light.png)](img/public-light.png)
 
 ### Dashboard
 
 #### Dark Theme
 
-![](img/dark-expanded.png)
+[![](img/dark-expanded.png)](img/dark-expanded.png)
 
 #### Light Theme
 
-![](img/light-expanded.png)
+[![](img/light-expanded.png)](img/light-expanded.png)
